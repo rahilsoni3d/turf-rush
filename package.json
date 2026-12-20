@@ -1,0 +1,9 @@
+{
+  "name": "turf-rush",
+  "version": "1.0.0",
+  "description": "Multiplayer territory-claiming game for phone and desktop browsers",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "preview": "node build-preview.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
