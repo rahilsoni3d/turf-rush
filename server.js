@@ -11,7 +11,7 @@ const MIME = {
   '.png': 'image/png', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.json': 'application/json',
 };
 
-const game = new Game({ width: 120, height: 120, tickMs: 110, targetPlayers: 10, maxHumans: 40 });
+const game = new Game({ width: 120, height: 120, tickMs: 110, targetPlayers: 0, maxHumans: 40 });
 
 const server = http.createServer((req, res) => {
   let p;
